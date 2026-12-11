@@ -49,6 +49,6 @@ Nigeria sits 19 of 19 on that gap: under-5 mortality moved -33.8% while prematur
 
 ## Data honesty
 
-The least complete indicator is Physicians at 49.4% of possible country-years. Treat any ranking that depends on it with care.
+The least complete indicator is Physicians at 48.2% of possible country-years. Treat any ranking that depends on it with care.
 
 Across all country-years, health spending per head and under-5 mortality have a Spearman correlation of -0.71. The direction is what theory predicts, but the value is a description of co-movement, not an effect size.

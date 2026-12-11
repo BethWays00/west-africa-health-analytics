@@ -1,13 +1,13 @@
 indicator_code,indicator_name,source,countries,observations,first_year,last_year,pct_of_possible
-SH.MED.PHYS.ZS,Physicians,World Bank,21,244,2000,2023,49.4
+SH.MED.PHYS.ZS,Physicians,World Bank,19,238,2000,2023,48.2
 NCDMORT3070,Premature NCD mortality probability (ages 30-70),WHO GHO,19,456,2000,2023,92.3
+SH.STA.MMRT,Maternal mortality ratio,World Bank,19,456,2000,2023,92.3
+SH.XPD.CHEX.PC.CD,Current health expenditure per capita,World Bank,19,456,2000,2023,92.3
+SH.XPD.GHED.GD.ZS,Domestic government health expenditure,World Bank,19,456,2000,2023,92.3
 NCD_BMI_30C,"Obesity prevalence, adults",WHO GHO,19,475,2000,2024,96.2
-SH.STA.MMRT,Maternal mortality ratio,World Bank,21,504,2000,2023,102.0
-SH.XPD.CHEX.PC.CD,Current health expenditure per capita,World Bank,21,504,2000,2023,102.0
-SH.XPD.GHED.GD.ZS,Domestic government health expenditure,World Bank,21,504,2000,2023,102.0
-SH.DYN.MORT,Under-5 mortality rate,World Bank,21,525,2000,2024,106.3
-SH.IMM.IDPT,DPT immunisation coverage,World Bank,21,525,2000,2024,106.3
-SP.DYN.LE00.IN,Life expectancy at birth,World Bank,21,525,2000,2024,106.3
-SP.POP.65UP.TO.ZS,Population aged 65 and over,World Bank,21,546,2000,2025,110.5
-SP.POP.TOTL,Total population,World Bank,21,546,2000,2025,110.5
-SP.URB.TOTL.IN.ZS,Urban population,World Bank,21,546,2000,2025,110.5
+SH.DYN.MORT,Under-5 mortality rate,World Bank,19,475,2000,2024,96.2
+SH.IMM.IDPT,DPT immunisation coverage,World Bank,19,475,2000,2024,96.2
+SP.DYN.LE00.IN,Life expectancy at birth,World Bank,19,475,2000,2024,96.2
+SP.POP.65UP.TO.ZS,Population aged 65 and over,World Bank,19,494,2000,2025,100.0
+SP.POP.TOTL,Total population,World Bank,19,494,2000,2025,100.0
+SP.URB.TOTL.IN.ZS,Urban population,World Bank,19,494,2000,2025,100.0
