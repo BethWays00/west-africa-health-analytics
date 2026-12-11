@@ -1,0 +1,20 @@
+country_code,country_name,child_mortality_pct_change,ncd_mortality_pct_change,ncd_pct_change_2023,gap_points,is_nigeria
+SLE,Sierra Leone,-51.4,43.1,44.5,94.5,False
+KEN,Kenya,-55.1,14.3,11.0,69.4,False
+ZAF,South Africa,-52.0,13.9,7.8,65.9,False
+IND,India,-62.0,2.6,-3.0,64.6,False
+SEN,Senegal,-64.2,-10.4,-4.5,53.8,False
+LBR,Liberia,-54.5,-2.6,0.4,51.9,False
+CPV,Cabo Verde,-60.8,-13.7,-16.7,47.1,False
+GHA,Ghana,-55.9,-11.3,-16.5,44.6,False
+GNB,Guinea-Bissau,-54.5,-10.9,-9.3,43.6,False
+GMB,Gambia,-55.3,-12.0,-7.9,43.3,False
+MLI,Mali,-51.6,-9.4,-9.8,42.2,False
+CIV,Cote d'Ivoire,-46.4,-6.9,-6.5,39.5,False
+NER,Niger,-47.0,-10.8,-8.5,36.2,False
+BFA,Burkina Faso,-49.9,-15.2,-16.9,34.7,False
+TGO,Togo,-44.6,-13.8,-14.9,30.8,False
+BRA,Brazil,-56.4,-29.0,-32.7,27.4,False
+GIN,Guinea,-36.4,-11.9,-12.3,24.5,False
+BEN,Benin,-35.6,-15.2,-20.3,20.4,False
+NGA,Nigeria,-33.8,-21.6,-8.7,12.2,True
