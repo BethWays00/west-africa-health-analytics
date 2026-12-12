@@ -1,5 +1,7 @@
 # West Africa Health Analytics
 
+By **Elizabeth Ojoye Ayomide**, also known as **Beth**, founder of [Bethways](https://bethways.netlify.app/#bethways).
+
 A reproducible analysis and interactive dashboard on one question:
 
 > **Is Nigeria's health burden shifting faster than its health system and financing
